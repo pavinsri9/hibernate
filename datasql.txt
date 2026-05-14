@@ -1,0 +1,11 @@
+data_sql
+
+INSERT INTO product
+(id, name, description, brand, price, category, release_date, available, quantative)
+VALUES
+(1, 'Laptop', 'Gaming laptop 16GB RAM', 'MSI', 85000.00, 'Electronics', '2024-10-05', true, 10),
+(2, 'Smartphone', '5G Android Phone', 'Samsung', 35000.00, 'Mobiles', '2025-02-18', true, 25),
+(3, 'Shoes', 'Running sports shoes', 'Nike', 5500.00, 'Fashion', '2025-01-12', false, 0),
+(4, 'Book', 'DSA interview prep book', 'Arihant', 499.00, 'Education', '2023-09-10', true, 50),
+(5, 'Headphones', 'Noise cancelling', 'Sony', 7999.00, 'Electronics', '2024-07-22', true, 15);
+
